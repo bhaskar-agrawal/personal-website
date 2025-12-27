@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-1",
+    "title": "Welcome to My Blog",
+    "excerpt": "This is a sample blog post to get you started. You can write about anything that interests you.",
+    "content": "# Welcome to My Blog\n\nThis is a sample blog post. You can write about anything that interests you - technology, life experiences, random thoughts, or anything else.\n\nFeel free to replace this content with your own thoughts and ideas. The blog supports markdown formatting, so you can use:\n\n- **Bold text**\n- *Italic text*\n- Lists\n- Code blocks\n- And more!\n\nHappy writing!\n\nLet me see if this is getting updated, then it will be good thing for us. ",
+    "date": "2024-12-27",
+    "year": 2024,
+    "month": 12,
+    "monthName": "December"
+  }
+]
